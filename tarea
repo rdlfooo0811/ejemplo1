@@ -1,0 +1,50 @@
+Proceso Calculadora
+	
+	Definir num1, num2, resultado Como Real
+	Definir opcion Como Entero
+	
+	Escribir "========================="
+	Escribir "      CALCULADORA"
+	Escribir "========================="
+	
+	Escribir "Ingrese el primer numero:"
+	Leer num1
+	
+	Escribir "Ingrese el segundo numero:"
+	Leer num2
+	
+	Escribir "Seleccione una opcion:"
+	Escribir "1. Suma"
+	Escribir "2. Resta"
+	Escribir "3. Multiplicacion"
+	Escribir "4. Division"
+	Leer opcion
+	
+	Segun opcion Hacer
+		
+		1:
+			resultado <- num1 + num2
+			Escribir "Resultado de la suma: ", resultado
+			
+		2:
+			resultado <- num1 - num2
+			Escribir "Resultado de la resta: ", resultado
+			
+		3:
+			resultado <- num1 * num2
+			Escribir "Resultado de la multiplicacion: ", resultado
+			
+		4:
+			Si num2 <> 0 Entonces
+				resultado <- num1 / num2
+				Escribir "Resultado de la division: ", resultado
+			SiNo
+				Escribir "Error: No se puede dividir entre cero"
+			FinSi
+			
+		De Otro Modo:
+			Escribir "Opcion no valida"
+			
+	FinSegun
+	
+FinProceso
